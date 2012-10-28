@@ -1,6 +1,6 @@
-#Welcome to the PureJavaComm aka PJC wiki!
+#Welcome to the PureJavaComm 
 
-PJC is an Application Programmin Interface (API) for accessing serial ports from Java, so this is a library aimed at programmers, not end users.
+PureJavaComm is an Application Programmin Interface (API) for accessing serial ports from Java, so this is a library aimed at programmers, not end users.
 
 PureJavaComm aims to be a drop-in replacement for Sun's (now Oracle) abandoned [JavaComm](http://www.oracle.com/technetwork/java/index-jsp-141752.html) and an easier to deploy alternative to [RXTX](http://rxtx.qbang.org/wiki/index.php/Main_Page).
  
