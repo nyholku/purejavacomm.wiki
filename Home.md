@@ -9,4 +9,4 @@ PJC is written 100% in Java so it is easier for Java programmers to develop and 
 For those interested in the history and internal workings of PureJavaComm should see the original and still pretty much up-to-date [home page of PureJavaComm](http://www.sparetimelabs.com/purejavacomm/index.html).
 
 Hopefully the installation and usage of this library is mostly self evident for Java programmers, nevertheless brief instructions can be found at 
-[Installing and Using PureJavaComm](https://github.com/nyholku/purejavacomm/wiki/Installing-PureJavaComm)
+[Installing PureJavaComm](https://github.com/nyholku/purejavacomm/wiki/Installing-PureJavaComm)
