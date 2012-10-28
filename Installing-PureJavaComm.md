@@ -50,4 +50,4 @@ This should run your code from the command line assuming above:
 Hopefully PJC Just Works(tm) for you and there is no need to modify it.
 
 If however you need to modify it, one way to do that is to include it in the source
-code base of your program. For an example of how compile and run the code in that kind of situation look at the `run` script in the top level of the PureJavaComm project, which scripts compile and run the built in test suite of PJC.
+code base of your program. For an example of how compile and run the code in that kind of situation look at the `run` script in the top level of the PureJavaComm project, which script compiles and runs the built in test suite in PJC.
