@@ -13,7 +13,7 @@ If your are converting code that uses Sun's JavaComm or RXTX all you need to do 
 the `import gnu.io.*;` or `import javax.comm.*;` to above.
 
 PureJavaComm aims to be drop in replacement for the JavaComm `SerialPort` as documented in the the 
-JavaComm javadoc.[JavaComm javadoc](http://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/package-summary.html)
+[JavaComm javadoc](http://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/package-summary.html)
 
 ## Compiling your code
 
