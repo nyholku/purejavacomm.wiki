@@ -15,13 +15,14 @@ the `import gnu.io.*;` or `import javax.comm.*;` to above.
 PureJavaComm aims to be drop in replacement for the JavaComm `SerialPort` as documented in the the 
 [JavaComm javadoc](http://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/package-summary.html)
 
-## Compiling your code
 
-### Using PJC in Eclipse
+## Using PJC in Eclipse
 
 Most people use some integrated development environment like **Eclipse**. To include PJC in your class path in  Eclipse you just need to go to the project **Properties** (right click on the project name in the **Package Expoler**) , select **Java Build Path** from the list in left and click **Add External JARs...** on the right and then browse to find the necessary .jar files, **purejavacomm.jar** and **jna.jar**.
 
-### Using PJC with command line tools
+## Using PJC with command line tools
+
+### Compiling your code
 
 Assuming following example source structure four your project:
 
@@ -38,10 +39,15 @@ then this command line should compile your code:
 
 `javac -d bin -sourcepath ./src -cp lib/purejavacomm.jar:lib/jna.jar src/yourpackage/YourMainClass.java`
 
-## Running your code
+### Running your code
 
 This should run your code from the command line assuming above:
 
 `java -cp bin:lib/purejavacomm.jar:lib/jna.jar yourpackage.YourMainClass`
 
-For a slightly different example see the 'run' script on the top level of PureJavaComm project.
+## Not using purejavacomm.jar 
+
+Hopefully PJC Just Works(tm) for you and there is no need to modify it.
+
+If however you need to modify it, one way to do that is to include it in the source
+code base of your program. For an example of how compile and run the code in that kind of situation look at the `run` script in the top level of the PureJavaComm project, which scripts compile and run the built in test suite of PJC.
