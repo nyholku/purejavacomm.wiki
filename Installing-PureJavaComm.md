@@ -1,6 +1,6 @@
 # Installing PureJavaComm (PJC)
 
-Basically, there is no installation, to o use PureJavaComm in your program it is only necessary to include it and JNA in your class path. 
+Basically, there is no installation, to use PureJavaComm in your program it is only necessary to include it and JNA in your class path. 
 
 
 ## Using PJC in your source code
