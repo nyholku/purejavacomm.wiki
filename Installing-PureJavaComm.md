@@ -2,7 +2,7 @@
 
 To use PureJavaComm in your program it is only necessary to include it and JNA in your class path. 
 
-Most people use some integrated development environment like Eclipse. To include PJC in your class path in  Eclipse you just need to go to the project Properties (right click on the project name in the Package Expoler) , select Java Build Path from the list in left and click Add External JARs... on the right and then browse to find the necessary .jar files, purejavacomm.jar and jna.jar.
+Most people use some integrated development environment like **Eclipse**. To include PJC in your class path in  Eclipse you just need to go to the project **Properties** (right click on the project name in the **Package Expoler**) , select **Java Build Path** from the list in left and click **Add External JARs...** on the right and then browse to find the necessary .jar files, ** purejavacomm.jar** and **jna.jar**.
 
 Assuming following example source structure four your project:
 
