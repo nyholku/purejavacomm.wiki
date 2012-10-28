@@ -7,12 +7,12 @@ Basically, there is no installation, to use PureJavaComm in your program it is o
 
 In your Java source code you just need to import the purejavacomm package like this:
 
-    import purejavacomm.SerialPort;
+    import purejavacomm.*;
 
 If your are converting code that uses Sun's JavaComm or RXTX all you need to do is to change
 the `import gnu.io.*;` or `import javax.comm.*;` to above.
 
-PureJavaComm aims to be drop in replacement for the JavaComm API as documented in the the 
+PureJavaComm aims to be drop in replacement for the JavaComm `SerialPort` as documented in the the 
 JavaComm javadoc.[JavaComm javadoc](http://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/package-summary.html)
 
 ## Compiling your code
