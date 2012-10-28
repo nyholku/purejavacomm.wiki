@@ -17,7 +17,11 @@ PureJavaComm aims to be drop in replacement for the JavaComm `SerialPort` as doc
 
 ## Compiling your code
 
+### Using PJC in Eclipse
+
 Most people use some integrated development environment like **Eclipse**. To include PJC in your class path in  Eclipse you just need to go to the project **Properties** (right click on the project name in the **Package Expoler**) , select **Java Build Path** from the list in left and click **Add External JARs...** on the right and then browse to find the necessary .jar files, **purejavacomm.jar** and **jna.jar**.
+
+### Using PJC with command line tools
 
 Assuming following example source structure four your project:
 
