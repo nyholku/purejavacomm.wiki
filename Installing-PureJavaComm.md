@@ -1,6 +1,21 @@
 # Installing PureJavaComm (PJC)
 
-To use PureJavaComm in your program it is only necessary to include it and JNA in your class path. 
+Basically, there is no installation, to o use PureJavaComm in your program it is only necessary to include it and JNA in your class path. 
+
+
+## Using PJC in your source code
+
+In your Java source code you just need to import the purejavacomm package like this:
+
+    import purejavacomm.SerialPort;
+
+If your are converting code that uses Sun's JavaComm or RXTX all you need to do is to change
+the `import gnu.io.*;` or `import javax.comm.*;` to above.
+
+PureJavaComm aims to be drop in replacement for the JavaComm API as documented in the the 
+JavaComm javadoc.[JavaComm javadoc](http://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/package-summary.html)
+
+## Compiling your code
 
 Most people use some integrated development environment like **Eclipse**. To include PJC in your class path in  Eclipse you just need to go to the project **Properties** (right click on the project name in the **Package Expoler**) , select **Java Build Path** from the list in left and click **Add External JARs...** on the right and then browse to find the necessary .jar files, **purejavacomm.jar** and **jna.jar**.
 
@@ -15,11 +30,14 @@ Assuming following example source structure four your project:
            jna.jar
            purejavacomm.jar`
 
-then this commandline should compile your code:
+then this command line should compile your code:
 
- 
-`javac -d bin -sourcepath ./src -cp lib/purejavacomm.jar:lib/jna.jar yourpackage/YourMainClass.java`
+`javac -d bin -sourcepath ./src -cp lib/purejavacomm.jar:lib/jna.jar src/yourpackage/YourMainClass.java`
 
-and this should run the code:
+## Running your code
+
+This should run your code from the command line assuming above:
 
 `java -cp bin:lib/purejavacomm.jar:lib/jna.jar yourpackage.YourMainClass`
+
+For a slightly different example see the 'run' script on the top level of PureJavaComm project.
