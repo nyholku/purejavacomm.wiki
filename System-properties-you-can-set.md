@@ -16,10 +16,27 @@ calls allows a larger number of file descriptors than select(). If you don't kno
 this means, you don't need this.
 
 **purejavacomm.portnamepattern**
+
 **purejavacomm.portnamepattern.macosx.JTermiosImpl**
+
+
 **purejavacomm.portnamepattern.windows.JTermiosImpl**
+
 **purejavacomm.portnamepattern.freebsd.JTermiosImpl**
+
 **purejavacomm.portnamepattern.linux.JTermiosImpl**
+
 **purejavacomm.portnamepattern.solaris.JTermiosImpl**
 
+These properties can be used to override the regular expression that is used to match operating system device names to filter out serial ports. You can set **purejavacomm.portnamepattern** to globally override the match pattern or you can individually override it for each operating system with other properties.
 
+Here is a list of the default regular expressions and what they match.
+
+  OS          Regular expression        Port name...
+  -------------------------------------------------------------------
+  Linux       ^tty*                     Starts with 'tty'
+  Mac OS      ^(tty\.|cu\.).*           Starts with 'cu.' or 'tty.'
+  FreeBSD     ^(tty\.|cu\.).*           Starts with 'cu.' or 'tty.'
+  Solaris     .*                        Anything goes
+  Windows     ^COM.*                    Starts with 'COM'
+  
