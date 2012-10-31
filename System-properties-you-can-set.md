@@ -27,7 +27,7 @@ this means, you don't need this.
 
 **purejavacomm.portnamepattern.solaris.JTermiosImpl**
 
-These properties can be used to override the regular expression that is used to match operating system device names to filter out serial ports. You can set **purejavacomm.portnamepattern** to globally override the match pattern or you can individually override it for each operating system with other properties.
+These properties can be used to override the regular expression that is used to match operating system device names to filter out serial ports. You can set **purejavacomm.portnamepattern** to globally override the match pattern or you can individually override it for each operating system with the one or more of the  other listed properties.
 
 Here is a list of the default regular expressions and what they match.
 
