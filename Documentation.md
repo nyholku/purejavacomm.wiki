@@ -4,4 +4,4 @@ You can find the documentation in the web.
 
 Try this link to [Sun's JavaComm javadoc](http://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/package-summary.html)
 
-and then there is this wiki and the [ChangeLog](https://github.com/nyholku/purejavacomm/blob/master/ChangeLog) is always worth reading.
+and then there is this [Wiki](https://github.com/nyholku/purejavacomm/wiki/_pages) and the [ChangeLog](https://github.com/nyholku/purejavacomm/blob/master/ChangeLog) is always worth reading.
