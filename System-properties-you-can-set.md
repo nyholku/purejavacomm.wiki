@@ -19,7 +19,6 @@ this means, you don't need this.
 
 **purejavacomm.portnamepattern.macosx.JTermiosImpl**
 
-
 **purejavacomm.portnamepattern.windows.JTermiosImpl**
 
 **purejavacomm.portnamepattern.freebsd.JTermiosImpl**
@@ -32,11 +31,14 @@ These properties can be used to override the regular expression that is used to 
 
 Here is a list of the default regular expressions and what they match.
 
-  OS          Regular expression        Port name...
-  -------------------------------------------------------------------
-  Linux       ^tty*                     Starts with 'tty'
-  Mac OS      ^(tty\.|cu\.).*           Starts with 'cu.' or 'tty.'
-  FreeBSD     ^(tty\.|cu\.).*           Starts with 'cu.' or 'tty.'
-  Solaris     .*                        Anything goes
-  Windows     ^COM.*                    Starts with 'COM'
   
+    OS          Regular expression        Port name...
+    -------------------------------------------------------------------
+    Linux       ^tty*                     Starts with 'tty'
+    Mac OS      ^(tty\.|cu\.).*           Starts with 'cu.' or 'tty.'
+    FreeBSD     ^(tty\.|cu\.).*           Starts with 'cu.' or 'tty.'
+    Solaris     .*                        Anything goes
+    Windows     ^COM.*                    Starts with 'COM'
+  
+  
+ 
