@@ -9,11 +9,18 @@ Following is a list of supported properties with brief explanation of their usag
 
 This sets the logging level (0-6) that controls the amount of trouble shooting information printed out to the console.
 
-**purejavacomm.use_poll**
+**purejavacomm.usepoll**
 
+(Prior to version 0.11 this was name purejavacomm.use_poll, the old name is 
+supported but deprecated).
+
+Note this parameter must be set before the port is instantiated.
+ 
 If set then internally PJC will use poll() system call instead of select(). Poll system
 calls allows a larger number of file descriptors than select(). If you don't know what
 this means, you don't need this.
+
+
 
 **purejavacomm.portnamepattern**
 
@@ -28,6 +35,8 @@ this means, you don't need this.
 **purejavacomm.portnamepattern.solaris.JTermiosImpl**
 
 These properties can be used to override the regular expression that is used to match operating system device names to filter out serial ports. You can set **purejavacomm.portnamepattern** to globally override the match pattern or you can individually override it for each operating system with the one or more of the  other listed properties.
+
+These properties can be set at anytime, but will not have effect on the Enumeration returned by CommPortIdentifier.getPortIdentifiers() that have been obtained before setting the property.
 
 Here is a list of the default regular expressions and what they match.
 
