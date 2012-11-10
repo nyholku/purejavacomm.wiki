@@ -11,16 +11,14 @@ This sets the logging level (0-6) that controls the amount of trouble shooting i
 
 **purejavacomm.usepoll**
 
-(Prior to version 0.11 this was name purejavacomm.use_poll, the old name is 
-supported but deprecated).
-
 Note this parameter must be set before the port is instantiated.
  
 If set then internally PJC will use poll() system call instead of select(). Poll system
 calls allows a larger number of file descriptors than select(). If you don't know what
 this means, you don't need this.
 
-
+(Prior to version 0.11 this was name purejavacomm.use_poll, the old name is 
+supported but deprecated).
 
 **purejavacomm.portnamepattern**
 
