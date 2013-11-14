@@ -8,7 +8,7 @@ PJC is written 100% in Java so it is easy for Java programmers to develop and de
 
 For those interested in the history and internal workings of PureJavaComm should see the original and still pretty much up-to-date [home page of PureJavaComm](http://www.sparetimelabs.com/purejavacomm/index.html).
 
-PJC is BSD licensed but please note it depends on JNA which is LGPL licensed.
+PJC is BSD licensed but please note it depends on JNA which is ASL and/or LGPL licensed.
 
 Hopefully the installation and usage of this library is mostly self evident for Java programmers, nevertheless brief instructions can be found at 
 [Installing PureJavaComm](https://github.com/nyholku/purejavacomm/wiki/Installing-PureJavaComm)
