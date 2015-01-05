@@ -1,4 +1,4 @@
-By setting system properties you can tweak the operation some aspects of PureJavaComm.
+By setting system properties you can tweak the operation of some aspects of PureJavaComm.
 
 You can set the system property in the code via `System.setProperty(name,value);` or
 on the command line when launching an application via the -D switch.
