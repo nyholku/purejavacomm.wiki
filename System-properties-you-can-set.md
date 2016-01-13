@@ -22,15 +22,15 @@ supported but deprecated).
 
 **purejavacomm.portnamepattern**
 
-**purejavacomm.portnamepattern.macosx.JTermiosImpl**
+**purejavacomm.portnamepattern.jtermios.macosx.JTermiosImpl**
 
-**purejavacomm.portnamepattern.windows.JTermiosImpl**
+**purejavacomm.portnamepattern.jtermios.windows.JTermiosImpl**
 
-**purejavacomm.portnamepattern.freebsd.JTermiosImpl**
+**purejavacomm.portnamepattern.jtermios.freebsd.JTermiosImpl**
 
-**purejavacomm.portnamepattern.linux.JTermiosImpl**
+**purejavacomm.portnamepattern.jtermios.linux.JTermiosImpl**
 
-**purejavacomm.portnamepattern.solaris.JTermiosImpl**
+**purejavacomm.portnamepattern.jtermios.solaris.JTermiosImpl**
 
 These properties can be used to override the regular expression that is used to match operating system device names to filter out serial ports. You can set **purejavacomm.portnamepattern** to globally override the match pattern or you can individually override it for each operating system with the one or more of the  other listed properties.
 
